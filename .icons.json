@@ -1,0 +1,11 @@
+{
+  "folders": {
+    "bank": { "color": "yellow", "icon": "piggy-bank" },
+    "email": { "color": "blue", "icon": "mail" },
+    "servers": { "color": "green", "icon": "server" },
+    "token": { "color": "orange", "icon": "key-round" },
+    "websites": { "color": "purple", "icon": "globe" },
+    "wifi": { "color": "cyan", "icon": "wifi" }
+  },
+  "version": 1
+}
